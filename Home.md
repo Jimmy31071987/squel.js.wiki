@@ -1,8 +1,8 @@
-Welcome to the squel.js wiki!
+Welcome to the sequel.js wiki!
 
-squel is a cross-platform JavaScript library designed to simplify the client-side scripting of HTML. 
+sequel is a cross-platform JavaScript library designed to simplify the client-side scripting of HTML. 
 
-squel is designed to make it easier to perform following functionalities with json and array objects
+sequel is designed to make it easier to perform following functionalities with json and array objects
 1. get Item from Json/array object list by property key and value
 2. get both case sensitive and case insensitive Items from Json/array list by property key contains any given value
 3. Sort list of objects by key
